@@ -16,8 +16,7 @@ Upon recombination, a “scar sequence” will be left behind.
 [Gene disruption in Escherichia coli: TcR and KmR cassettes with the option of Flp-catalyzed excision of the antibiotic-resistance determinant](https://www.sciencedirect.com/science/article/pii/037811199500193A?via%3Dihub)
 
 
-<details>
-<summary><h2>Step 1: Transformation of pCP20</h2></summary>
+## Step 1: Transformation of pCP20
 
 **Materials & Equipment**
 
@@ -34,7 +33,6 @@ Follow the standard [Electroporation protocol](), as listed below.
 
 Note that pCP20 has a temperature sensitive origin of replication and requires growth at 30°C for replication to occur. All recovery and plating steps should be done at this temperature. 
 
----
 
 **Protocol**
 
@@ -48,11 +46,8 @@ Note that pCP20 has a temperature sensitive origin of replication and requires g
 8. After the recovery period is complete, spread 10µL - 100µL of culture onto plates and allowed to grow for ≥ 14 hours at an appropriate temperature. 
 9. Store the remainder of the transformed culture at 4°C. If you don’t have colonies on your plate, you can try concentrating and plating the remainder of the culture. 
 
-</details>
 
----
-<details>
-<summary> <h2>Step 2: Inducing FLP Recombination</h2></summary>
+## Step 2: Inducing FLP Recombination
 
 
 **Materials & Equipment**
@@ -65,8 +60,6 @@ Note that pCP20 has a temperature sensitive origin of replication and requires g
 
 This step triggers recombination to occur by expressing the *flp* gene under a temperature shock. The trick is that this temperature shock, in addition to triggering recombination, will disable the replication of pCP20 and curing it from the strain. 
 
----
-
 **Protocol**
 
 1. Pick a single colony from a plate containing the strain to be recombined that harbors the [pCP20](https://www.notion.so/pCP20-68c6bbad34d34c0194e0280a3b8dfaba) plasmid and inoculate 5mL of [Lysogeny Broth (LB)](https://www.notion.so/Lysogeny-Broth-LB-897ba670d72745ca934f44dd64c87c42) in a large test tube or erlenmeyer flask.
@@ -74,11 +67,9 @@ This step triggers recombination to occur by expressing the *flp* gene under a t
 3. Once saturated, perform a $1:10^6$ dilution into fresh LB. This should be done by perform 3 serial $1:10^2$ dilution series into 5 mL of LB.
 4. Onto a pure LB plate, spread 50µL if the $1:10^6$ diluted LB culture and allow to grow overnight at 30° C to prevent loss of pCP20 from colonies that were not cured. 
 
-</details>
 
+## Step 3: Selecting for Recombinants
 
-<details>
-<summary>Step 3: Selecting for Recombinants</summary>
 
 **Materials & Equipment**
 
@@ -92,7 +83,6 @@ This step triggers recombination to occur by expressing the *flp* gene under a t
 
 This step is a manual procedure to screen through colonies produced in step 2. Successful recombinants will only grow on an LB agar plate, and not on an ampicillin plate (indicating that they’ve lost the pCP20 plasmid) nor a plate with the original selection cassette (indicating that the selection marker has been removed from the chromosome). You should perform colony PCR on final candidate recombinants and send the segment for sequencing to ensure you have what you think you have. 
 
----
 
 **Protocol**
 
