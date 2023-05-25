@@ -1,13 +1,17 @@
 # Contents
 
 ## Recipes & Stocks
-### Media Recipes
+<details>
+<summary> <h3> Media Recipes </h3></summary>
+
 * [Trace Metal Mix (Micronutrients)]()
 * [N-C- Minimal Medium]()
 * [M9 Minimal Medium]()
 * [M63 Minimal Medium]()
 * [MOPS Medium + MOPS Modified Medium]()
 * [RDM (Rich Defined Medium)]()
+
+</details>
 
 ### Chemical Stocks
 * [Antibiotics for *E. coli*]()
