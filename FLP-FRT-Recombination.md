@@ -1,8 +1,7 @@
 Protocol Reference: [](https://barricklab.org/twiki/bin/view/Lab/ProcedureFLPFRTRecombination)
 Timescale: 3 - 4 days
 
-<details>
-<summary><h2>Brief Description</h2></summary>
+## Brief Description
 
 FLP-FRT recombination uses a temperature induction of the pCP20 plasmid to excise DNA that is flanked between two FRT sequences. While technically simple, the whole process takes 3 - 4 days depending on when you start inducing the FLP recombination. The most annoying step is screening through potential recombinants as the efficiency is strain-dependent. 
 
@@ -16,7 +15,6 @@ Upon recombination, a “scar sequence” will be left behind.
 
 [Gene disruption in Escherichia coli: TcR and KmR cassettes with the option of Flp-catalyzed excision of the antibiotic-resistance determinant](https://www.sciencedirect.com/science/article/pii/037811199500193A?via%3Dihub)
 
-</details>
 
 <details>
 <summary><h2>Step 1: Transformation of pCP20</h2></summary>
