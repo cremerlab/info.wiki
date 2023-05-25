@@ -1,5 +1,3 @@
-# FLP-FRT Recombination
-
 Protocol Reference: [](https://barricklab.org/twiki/bin/view/Lab/ProcedureFLPFRTRecombination)
 Timescale: 3 - 4 days
 
