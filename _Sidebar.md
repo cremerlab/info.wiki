@@ -14,7 +14,7 @@
 </details>
 
 ### Chemical Stocks
-* [Antibiotics for *E. coli*]()
+* [Antibiotics](https://github.com/cremerlab/info/wiki/Antibiotics)
 * [Carbon Sources]()
 
 ## Protocols
