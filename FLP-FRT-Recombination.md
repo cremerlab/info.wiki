@@ -62,7 +62,7 @@ This step triggers recombination to occur by expressing the *flp* gene under a t
 
 **Protocol**
 
-1. Pick a single colony from a plate containing the strain to be recombined that harbors the [pCP20](https://www.notion.so/pCP20-68c6bbad34d34c0194e0280a3b8dfaba) plasmid and inoculate 5mL of [Lysogeny Broth (LB)](https://www.notion.so/Lysogeny-Broth-LB-897ba670d72745ca934f44dd64c87c42) in a large test tube or erlenmeyer flask.
+1. Pick a single colony from a plate containing the strain to be recombined that harbors the pCP20 plasmid and inoculate 5mL of LB in a large test tube or erlenmeyer flask.
 2. Allow the culture to grow at 42°C overnight (or at least until saturation) to allow for recombinants to proliferate. 
 3. Once saturated, perform a $1:10^6$ dilution into fresh LB. This should be done by perform 3 serial $1:10^2$ dilution series into 5 mL of LB.
 4. Onto a pure LB plate, spread 50µL if the $1:10^6$ diluted LB culture and allow to grow overnight at 30° C to prevent loss of pCP20 from colonies that were not cured. 
